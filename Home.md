@@ -23,8 +23,6 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 * 各種スイッチはポート節約のためマトリクス接続を採用。
 * 電子オルゴール演奏と音声再生の同時鳴動（コンカレント再生）に対応。
 
-### 👉 [**代替基板とオリジナル回路との繋ぎ込みの手順 ↗**](https://blog.canpan.info/charts/archive/506)
-
 --------
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
@@ -44,6 +42,8 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 <br>
 <img width="60%" alt="PY32_KIDSdriver_cost" src="https://github.com/user-attachments/assets/4d6734ed-94ab-4e9f-aea7-f51c063ea5f8" />
 </p>
+
+### 👉 [**代替基板とオリジナル回路との繋ぎ込みの手順 ↗**](https://blog.canpan.info/charts/archive/506)
 
 ---
 
