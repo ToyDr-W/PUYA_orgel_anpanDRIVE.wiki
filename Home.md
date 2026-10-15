@@ -5,6 +5,10 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 安価なマイコン **PY32F002A** を使用し、高音質な音声再生とおもちゃ修理への応用を目指した電子オルゴールプロジェクトです。
 本プロジェクトは、名張市つつじが丘おもちゃ病院 院長Dr.大泉さま をはじめとする先達の修理事例やノウハウをリサーチし、その成果を共有・発展させる精神に基づき、糸魚川で活動する私（おもちゃクリニックゆりかご 代表ToyDr.わたなべ）の責任で公開しています。 
 
+<p align="center">
+<img width="30%" alt="260319_Driver (1)" src="https://github.com/user-attachments/assets/12a9d924-2967-4b76-b3e0-3d229ca70d1b" />
+<img width="30%" alt="260412_DriverHandle (4)" src="https://github.com/user-attachments/assets/d385003d-e534-46a6-81f9-71ecbae70064" />
+</p>
 
 ## 🛠️ プロジェクトの概要と特徴
 
