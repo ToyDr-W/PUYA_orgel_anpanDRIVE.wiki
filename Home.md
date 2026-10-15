@@ -15,15 +15,15 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 * **orgel_SW_F002A_16**: 16ピンの **PY32F002A** を採用し、内蔵フラッシュ容量を活かしておしゃべり音声を多数収録。
 * **高音質と省エネ**: SYSCLK 48MHzなどの優れた設計を継承し、非稼働時は **Sleepモード**（消費電流4μA）で省電力化。
 
+- **直接ダウンロード**: [GitHub登録時、安定版 Source code (zip 16.1MB) ](https://github.com/ToyDr-W/CH32_MIMICRY_V006F8P6/archive/refs/tags/v1.0.0.zip)
+- **開発プロジェクト**: `orgel1_4_anpanDRIVE_HANDLE\orgel_SW_F002A_16`
+- **ワークスペース/プロジェクトファイル**: `PY32F002.wvproj`
+
 ## 🛠️ 仕様・動作パラメーター
 * 各種スイッチはポート節約のためマトリクス接続を採用。
 * 電子オルゴール演奏と音声再生の同時鳴動（コンカレント再生）に対応。
 
 ### 👉 [**代替基板とオリジナル回路との繋ぎ込みの手順 ↗**](https://blog.canpan.info/charts/archive/506)
-
-- **直接ダウンロード**: [GitHub登録時、安定版 Source code (zip 16.1MB) ](https://github.com/ToyDr-W/CH32_MIMICRY_V006F8P6/archive/refs/tags/v1.0.0.zip)
-- **開発プロジェクト**: `orgel1_4_anpanDRIVE_HANDLE\orgel_SW_F002A_16`
-- **ワークスペース/プロジェクトファイル**: `PY32F002.wvproj`
 
 --------
 
