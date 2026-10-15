@@ -28,9 +28,9 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
 <p align="center">
   <a href="https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ"><img width="60%" alt="260330_PY_DRIVE_test (4)" src="https://github.com/user-attachments/assets/993ce7cd-1ff7-4cd5-abb4-3b8b26d7af3f" />
-  <br>
-       <br>▶️ YouTubeで動作確認動画を再生する
+        <br>▶️ YouTubeで動作確認動画を再生する
   </a>
+ <br>
 <br>
 <img width="60%" alt="PY32_KIDSdriver_cost" src="https://github.com/user-attachments/assets/4d6734ed-94ab-4e9f-aea7-f51c063ea5f8" />
 </p>
