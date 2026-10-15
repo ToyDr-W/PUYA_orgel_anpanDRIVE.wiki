@@ -19,6 +19,12 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 - **直接ダウンロード**: [GitHub登録時、安定版 Source code (zip 16.1MB) ](https://github.com/ToyDr-W/CH32_MIMICRY_V006F8P6/archive/refs/tags/v1.0.0.zip)
 - **開発プロジェクト**: `orgel1_4_anpanDRIVE_HANDLE\orgel_SW_F002A_16`
 - **ワークスペース/プロジェクトファイル**: `PY32F002.wvproj`
+<p align="center">
+<a href="https://youtu.be/mQQ3cmyc7bE?si=VWwZcOPUMpR0IrBd"><img width="60%" alt="260412_DriverHandle (4)" src="https://github.com/user-attachments/assets/983585fb-b343-4eeb-98b3-796238c4788d" />
+        <br>▶️ YouTubeで動作確認動画を再生する ↗
+  </a>
+ <br>
+</p>
 
 --------
 
@@ -38,7 +44,7 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
 <p align="center">
   <a href="https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ"><img width="60%" alt="260330_PY_DRIVE_test (4)" src="https://github.com/user-attachments/assets/993ce7cd-1ff7-4cd5-abb4-3b8b26d7af3f" />
-        <br>▶️ YouTubeで動作確認動画を再生する
+        <br>▶️ YouTubeで動作確認動画を再生する ↗
   </a>
  <br>
 <br>
