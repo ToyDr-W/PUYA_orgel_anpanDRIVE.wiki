@@ -19,7 +19,18 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 * **回路図・基板**: リポジトリ内の `Circuit_Schematic/` および `PCB_Layout/` フォルダを参照。
+<p align="center">
+<img width="80%" alt="orgel_SW_DRIVE_F002A_16_BTL" src="https://github.com/user-attachments/assets/92d9cb03-bed5-407a-852f-997d26c837c0" />
+<br>
+<img width="60%" alt="orgel_SW_DRIVE_F002A_16_BTL_pb" src="https://github.com/user-attachments/assets/f602cbab-bb38-49d5-92d0-29767d3a7b3f" />
+</p>
+
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
+<p align="center">
+[<img width="45%" alt="260330_PY_DRIVE_test (1)" src="https://github.com/user-attachments/assets/4471fea2-349e-4493-b1ce-62d4bb606a21" />](https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ)
+<br>
+[<img width="40%" alt="PY32_KIDSdriver_cost" src="https://github.com/user-attachments/assets/531f01be-ed23-4edf-83a4-292e64dad820" />](https://github.com/user-attachments/files/33513899/PY32_KIDSdriver_cost.pdf)
+</p>
 
 ---
 
