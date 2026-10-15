@@ -20,7 +20,25 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 * **回路図・基板**: リポジトリ内の `Circuit_Schematic/` および `PCB_Layout/` フォルダを参照。
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
 
-## 🔄 改訂履歴 & 参考文献
-* **2026/10/15**: 初版リリース。（GitHub開始時、安定版）
-* **リンク**: [オリジナル元の開発者ブログ](https://tutujith.blog.fc2.com/blog-entry-988.html) や [私個人のブログ](https://blog.canpan.info/charts/archive/505) を参照。
+---
 
+## 🔄 改訂履歴 (Change Log)
+
+<details>
+<summary>クリックして詳細を展開 / Click to view details</summary>
+
+### 📄 更新情報
+- **2026/10/16*: 初版リリース。（GitHub開始時、安定版）
+
+</details>
+
+---
+
+## 📄 参考文献・リンク
+*※外部サイトは Ctrl（MacはCmd）キーを押しながらクリックすると別タブで開けます。*
+
+- **開発者ブログ**: [キッズドライバー「アガツマ」ハンドルの修理（マイコン換装） - 名張市つつじが丘おもちゃ病院 ↗](https://tutujith.blog.fc2.com/blog-entry-988.html)
+- **解説ブログ**: [おもちゃ修理「電子カルテ」（ToyDr.わたなべ個人ブログ） ↗](https://blog.canpan.info/charts/archive/505)
+- **開発環境・基板設計ツール**: Keil MDK uVision5 / Fritzing Version 0.9.4 
+
+---
