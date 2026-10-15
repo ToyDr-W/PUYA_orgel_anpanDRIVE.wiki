@@ -6,8 +6,7 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 本プロジェクトは、名張市つつじが丘おもちゃ病院 院長Dr.大泉さま をはじめとする先達の修理事例やノウハウをリサーチし、その成果を共有・発展させる精神に基づき、糸魚川で活動する私（おもちゃクリニックゆりかご 代表ToyDr.わたなべ）の責任で公開しています。 
 
 <p align="center">
-<img width="30%" alt="260319_Driver (1)" src="https://github.com/user-attachments/assets/12a9d924-2967-4b76-b3e0-3d229ca70d1b" />
-<img width="30%" alt="260412_DriverHandle (4)" src="https://github.com/user-attachments/assets/d385003d-e534-46a6-81f9-71ecbae70064" />
+<img width="60%" alt="260319_Driver (1)" src="https://github.com/user-attachments/assets/12a9d924-2967-4b76-b3e0-3d229ca70d1b" />
 </p>
 
 ## 🛠️ プロジェクトの概要と特徴
@@ -20,7 +19,7 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 - **開発プロジェクト**: `orgel1_4_anpanDRIVE_HANDLE\orgel_SW_F002A_16`
 - **ワークスペース/プロジェクトファイル**: `PY32F002.wvproj`
 <p align="center">
-<a href="https://youtu.be/mQQ3cmyc7bE?si=VWwZcOPUMpR0IrBd"><img width="60%" alt="260412_DriverHandle (4)" src="https://github.com/user-attachments/assets/983585fb-b343-4eeb-98b3-796238c4788d" />
+<a href="https://youtu.be/mQQ3cmyc7bE?si=VWwZcOPUMpR0IrBd"><img width="60%" alt="260412_DriverHandle (4)" src="https://github.com/user-attachments/assets/d385003d-e534-46a6-81f9-71ecbae70064" />
         <br>▶️ YouTubeで動作確認動画を再生する ↗
   </a>
  <br>
