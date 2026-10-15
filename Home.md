@@ -33,7 +33,7 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 <img width="60%" alt="orgel_SW_DRIVE_F002A_16_BTL_pb" src="https://github.com/user-attachments/assets/f602cbab-bb38-49d5-92d0-29767d3a7b3f" />
 <br>
 <br>
-👉 <a href="https://blog.canpan.info/charts/archive/506">**代替基板とオリジナル回路との繋ぎ込みの手順 ↗**</a>
+👉 <a href="https://blog.canpan.info/charts/archive/506">代替基板とオリジナル回路との繋ぎ込みの手順 ↗</a>
 </p>
 
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
