@@ -31,7 +31,7 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 <img width="60%" alt="orgel_SW_DRIVE_F002A_16_BTL" src="https://github.com/user-attachments/assets/92d9cb03-bed5-407a-852f-997d26c837c0" />
 <br>
 <img width="60%" alt="orgel_SW_DRIVE_F002A_16_BTL_pb" src="https://github.com/user-attachments/assets/f602cbab-bb38-49d5-92d0-29767d3a7b3f" />
-
+<br>
 👉 [**代替基板とオリジナル回路との繋ぎ込みの手順 ↗**](https://blog.canpan.info/charts/archive/506)
 </p>
 
