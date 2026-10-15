@@ -27,8 +27,11 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
 <p align="center">
-[<img width="60%" alt="260330_PY_DRIVE_test (1)" src="https://github.com/user-attachments/assets/4471fea2-349e-4493-b1ce-62d4bb606a21">](https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ)
-  <a href="https://github.com/user-attachments/files/33513899/PY32_KIDSdriver_cost.pdf"><img width="60%" alt="PY32_KIDSdriver_cost" src="https://github.com/user-attachments/assets/531f01be-ed23-4edf-83a4-292e64dad820" />
+<img width="45%" alt="260330_PY_DRIVE_test (1)" src="https://github.com/user-attachments/assets/11dc0aea-4926-48d4-b4f3-a727c1e65790" />
+<br>
+  <a href="https://github.com/user-attachments/files/33513899/PY32_KIDSdriver_cost.pdf"><img width="60%" alt="PY32_KIDSdriver_cost" src="https://github.com/user-attachments/assets/531f01be-ed23-4edf-83a4-292e64dad820" /></a>
+  <br>
+  <a href="https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ"><img width="45%" alt="260330_PY_DRIVE_test (4)" src="https://github.com/user-attachments/assets/993ce7cd-1ff7-4cd5-abb4-3b8b26d7af3f" />
   <br>
        <br>▶️ YouTubeで動作確認動画を再生する
   </a>
