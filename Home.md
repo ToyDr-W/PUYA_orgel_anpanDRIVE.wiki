@@ -34,8 +34,9 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 <br>
 <br>
 👉 <a href="https://blog.canpan.info/charts/archive/506">代替基板とオリジナル回路との繋ぎ込みの手順 ↗</a>
+<br>
+<br>
 </p>
-
 
 * **事前検証**: 100均の「アメリカンパトロールカー」等を用いた仮組みテストで機能確認を徹底。
 <p align="center">
