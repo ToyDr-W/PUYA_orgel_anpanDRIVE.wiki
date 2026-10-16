@@ -80,8 +80,8 @@ Based on research into the repair case studies and expertise shared by pioneers�
 
 ## 🛠 Project Overview & Features
 
-- • Utilizes the 16-pin PY32F002A, leveraging its built-in flash memory capacity to include a wide variety of voice and speech clips.
-- • Employs a matrix connection style for various switches to minimize I/O port usage.
+- Utilizes the 16-pin PY32F002A, leveraging its built-in flash memory capacity to include a wide variety of voice and speech clips.
+- Employs a matrix connection style for various switches to minimize I/O port usage.
 - • Supports concurrent playback, allowing the electronic music box melody and built-in audio effects to play simultaneously.
 
 - • Direct Download: Stable Version Source Code (zip 16.1MB) available upon GitHub registration
