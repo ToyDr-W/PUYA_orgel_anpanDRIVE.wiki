@@ -72,3 +72,45 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 - **開発環境・基板設計ツール**: Keil MDK uVision5 / Fritzing Version 0.9.4 
 
 ---
+---
+# 🧸 PUYA MCU-Powered Electronic Music Box Board (anpanDRIVE)
+
+This is an electronic music box project aimed at achieving high-quality audio playback and practical application in toy repairs using the affordable PY32F002A microcontroller.
+Based on research into the repair case studies and expertise shared by pioneers—most notably Dr. Oizumi, the Director of the Nabari-shi Tsutsujigaoka Toy Hospital—this project is published under the responsibility of myself (ToyDr. Watanabe, Representative of Toy Clinic Cradle based in Itoigawa), with the spirit of sharing and further developing these achievements.
+260319_Driver (1)
+
+## 🛠 Project Overview & Features
+
+• Utilizes the 16-pin PY32F002A, leveraging its built-in flash memory capacity to include a wide variety of voice and speech clips.
+• Employs a matrix connection style for various switches to minimize I/O port usage.
+• Supports concurrent playback, allowing the electronic music box melody and built-in audio effects to play simultaneously.
+• Direct Download: Stable Version Source Code (zip 16.1MB) available upon GitHub registration
+• Development Project: orgel[1](https://github.com/ToyDr-W/PUYA_orgel_anpanDRIVE/wiki#:~:text=%E7%9B%B4%E6%8E%A5%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89:%20GitHub%E7%99%BB%E9%8C%B2%E6%99%82%E3%80%81%E5%AE%89%E5%AE%9A%E7%89%88%20Source%20code%20(zip%2016.1MB)_4_anpanDRIVE_HANDLE\orgel_SW_F002A_16
+• Workspace/Project File: PY32F002.wvproj
+260412_DriverHandle (4)
+▶ [Watch the operation test video on YouTube] ↗
+
+## 📊 Circuit Schematics, Board Layout & Prototypes
+
+• Schematics & Boards: Please refer to the Circuit_Schematic/ and PCB_Layout/ folders within the repository.
+orgel_SW_DRIVE_F002A_[1](https://github.com/ToyDr-W/PUYA_orgel_anpanDRIVE/wiki#:~:text=%E5%9B%9E%E8%B7%AF%E5%9B%B3%E3%83%BB%E5%9F%BA%E6%9D%BF:%20%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E5%86%85%E3%81%AE%20Circuit_Schematic/%20%E3%81%8A%E3%82%88%E3%81%B3%20PCB_Layout/%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%82%92%E5%8F%82%E7%85%A7)6_BTL
+orgel_SW_DRIVE_F002A_16_BTL_pb
+👉 [Wiring procedures connecting the alternative board to the original circuit] ↗
+• Pre-verification: Thorough functionality checks were conducted through temporary assembly tests using 100-yen shop toys like the "American Patrol Car".
+260330_PY_DRIVE_test (4)
+▶ [Watch the operation test video on YouTube] ↗
+
+## 🔄 Change Log
+
+Click to view details
+
+### 📄 Update Information
+
+• 2026/10/16: Initial release (Stable version at GitHub launch).
+
+## 📄 References & Links
+
+※ External sites can be opened in a new tab by holding down the Ctrl key (Cmd key on Mac) while clicking.
+• Developer's Blog: Repairing the Kids' Driver "Agatsuma" Steering Wheel (Microcontroller Replacement) - Nabari Tsutsujigaoka Toy Hospital ↗
+• Explanatory Blog: Toy Repair "Electronic Medical Records" (ToyDr. Watanabe's Personal Blog) ↗
+• Development Environments & PCB Design Tools: Keil MDK uVision5 / Fritzing Version 0.9.4
