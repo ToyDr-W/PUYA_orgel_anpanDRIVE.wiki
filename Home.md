@@ -102,8 +102,6 @@ orgel_SW_DRIVE_F002A_16_BTL_pb
 
 ## 🔄 Change Log
 
-Click to view details
-
 ### 📄 Update Information
 
 * 2026/10/16: Initial release (Stable version at GitHub launch).
@@ -111,6 +109,6 @@ Click to view details
 ## 📄 References & Links
 
 ※ External sites can be opened in a new tab by holding down the Ctrl key (Cmd key on Mac) while clicking.
-* Developer's Blog: Repairing the Kids' Driver "Agatsuma" Steering Wheel (Microcontroller Replacement) - Nabari Tsutsujigaoka Toy Hospital ↗
-* Explanatory Blog: Toy Repair "Electronic Medical Records" (ToyDr. Watanabe's Personal Blog) ↗
+* Developer's Blog: [Repairing the Kids' Driver "Agatsuma" Steering Wheel (Microcontroller Replacement) - Nabari city Tsutsujigaoka Toy Hospital ↗](https://tutujith.blog.fc2.com/blog-entry-988.html)
+* Explanatory Blog: [Toy Repair "Electronic Medical Records" (ToyDr. Watanabe's Personal Blog) ↗](https://blog.canpan.info/charts/archive/505)
 * Development Environments & PCB Design Tools: Keil MDK uVision5 / Fritzing Version 0.9.4
