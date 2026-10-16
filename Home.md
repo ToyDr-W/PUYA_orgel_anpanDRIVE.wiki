@@ -33,9 +33,9 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
 
 | フォルダ・ファイル名 | 内容 |
 | :--- | :--- |
+| `orgel1_4_anpanDRIVE_HANDLE/` | マイコン用のソースコード / ファームウェア |
 | `Circuit_Schematic/` | 電子回路図データ |
 | `PCB_Layout/` | 基板レイアウト（ユニバーサル基板） |
-| `orgel1_4_anpanDRIVE_HANDLE/` | マイコン用のソースコード / ファームウェア |
 | `image/` | プロジェクトに関する画像・写真素材 |
 
 ---
