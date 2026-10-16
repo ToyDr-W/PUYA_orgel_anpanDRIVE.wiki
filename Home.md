@@ -93,12 +93,11 @@ Based on research into the repair case studies and expertise shared by pioneers�
 ## 📊 Circuit Schematics, Board Layout & Prototypes
 
 * Schematics & Boards: Please refer to the Circuit_Schematic/ and PCB_Layout/ folders within the repository.
-orgel_SW_DRIVE_F002A_[1](https://github.com/ToyDr-W/PUYA_orgel_anpanDRIVE/wiki#:~:text=%E5%9B%9E%E8%B7%AF%E5%9B%B3%E3%83%BB%E5%9F%BA%E6%9D%BF:%20%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E5%86%85%E3%81%AE%20Circuit_Schematic/%20%E3%81%8A%E3%82%88%E3%81%B3%20PCB_Layout/%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%82%92%E5%8F%82%E7%85%A7)6_BTL
-orgel_SW_DRIVE_F002A_16_BTL_pb
-👉 [Wiring procedures connecting the alternative board to the original circuit] ↗
+[orgel_SW_DRIVE_F002A_16_BTL](https://github.com/ToyDr-W/PUYA_orgel_anpanDRIVE/wiki#:~:text=%E5%9B%9E%E8%B7%AF%E5%9B%B3%E3%83%BB%E5%9F%BA%E6%9D%BF:%20%E3%83%AA%E3%83%9D%E3%82%B8%E3%83%88%E3%83%AA%E5%86%85%E3%81%AE%20Circuit_Schematic/%20%E3%81%8A%E3%82%88%E3%81%B3%20PCB_Layout/%20%E3%83%95%E3%82%A9%E3%83%AB%E3%83%80%E3%82%92%E5%8F%82%E7%85%A7)
+👉 [Wiring procedures connecting the alternative board to the original circuit ↗](https://blog.canpan.info/charts/archive/506)
+
 * Pre-verification: Thorough functionality checks were conducted through temporary assembly tests using 100-yen shop toys like the "American Patrol Car".
-260330_PY_DRIVE_test (4)
-▶ [Watch the operation test video on YouTube] ↗
+▶ <a href="https://youtu.be/TzTDyeH1QvY?si=AUzYt9wIAXXPYaBJ">Watch the operation test video on YouTube ↗</a>
 
 ## 🔄 Change Log
 
