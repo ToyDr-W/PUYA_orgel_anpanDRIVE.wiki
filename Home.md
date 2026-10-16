@@ -25,7 +25,20 @@ Welcome to the PUYA_orgel_anpanDRIVE wiki!
  <br>
 </p>
 
---------
+---
+
+## 📂 リポジトリの構成
+
+本リポジトリには以下のデータが含まれています。
+
+| フォルダ・ファイル名 | 内容 |
+| :--- | :--- |
+| `Circuit_Schematic/` | 電子回路図データ |
+| `PCB_Layout/` | 基板レイアウト（ユニバーサル基板） |
+| `orgel1_4_anpanDRIVE_HANDLE/` | マイコン用のソースコード / ファームウェア |
+| `image/` | プロジェクトに関する画像・写真素材 |
+
+---
 
 ## 📊 回路図・基板レイアウト・プロトタイプ
 * **回路図・基板**: リポジトリ内の `Circuit_Schematic/` および `PCB_Layout/` フォルダを参照。
